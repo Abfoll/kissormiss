@@ -260,14 +260,14 @@ Android
 bash
 
 cd mobile
-npx expo build:android
+npx eas build --platform android
 
 Follow the prompts to generate APK or AAB file.
 iOS
 bash
 
 cd mobile
-npx expo build:ios
+npx eas build --platform ios
 
 Follow the prompts to generate IPA file.
 Publish to App Stores

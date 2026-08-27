@@ -1,3 +1,3 @@
 {
-  "expo": { "name": "Kiss or Miss", "slug": "kiss-or-miss", "version": "1.0.0", "orientation": "portrait", "userInterfaceStyle": "light" }
+  "expo": { "name": "Kiss or Miss", "slug": "kiss-or-miss", "version": "1.0.0", "orientation": "portrait", "userInterfaceStyle": "light", "android": { "package": "com.abfoll.kissormiss" }, "ios": { "bundleIdentifier": "com.abfoll.kissormiss" } }
 }
