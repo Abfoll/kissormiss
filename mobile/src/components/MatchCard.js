@@ -1,0 +1,2 @@
+import { Text, View } from 'react-native';
+export default function MatchCard({ match }) { return <View style={{ padding: 16 }}><Text>{match.users?.map((user) => user.name).join(' & ')}</Text></View>; }

@@ -1,0 +1,2 @@
+import { Image, Text, View } from 'react-native';
+export default function PhotoCard({ user }) { return <View><Image source={{ uri: user.photo }} style={{ width: '100%', height: 360, borderRadius: 16 }} /><Text style={{ fontSize: 24, fontWeight: '700' }}>{user.name}</Text><Text>{user.bio}</Text></View>; }

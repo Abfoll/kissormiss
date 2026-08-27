@@ -1,0 +1,2 @@
+import { Button, Text, View } from 'react-native';
+export default function RegisterScreen({ navigation }) { return <View style={{ flex: 1, justifyContent: 'center', padding: 24 }}><Text style={{ fontSize: 28 }}>Join Kiss or Miss</Text><Button title="Back to login" onPress={() => navigation.goBack()} /></View>; }

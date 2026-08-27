@@ -1,0 +1,2 @@
+import { Button, View } from 'react-native';
+export default function SwipeButtons({ onPass, onLike }) { return <View style={{ flexDirection: 'row', justifyContent: 'space-around', marginTop: 20 }}><Button title="Pass" onPress={onPass} /><Button title="Like" onPress={onLike} /></View>; }

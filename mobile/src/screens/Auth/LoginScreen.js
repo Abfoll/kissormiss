@@ -1,0 +1,2 @@
+import { Button, Text, View } from 'react-native';
+export default function LoginScreen({ navigation }) { return <View style={{ flex: 1, justifyContent: 'center', padding: 24 }}><Text style={{ fontSize: 28 }}>Welcome back</Text><Button title="Create an account" onPress={() => navigation.navigate('Register')} /></View>; }
